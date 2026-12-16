@@ -12,7 +12,7 @@ MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
 BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 BG, INK, CMD, OUT, DIM = (24, 37, 67), (19, 35, 58), (152, 214, 170), (236, 241, 248), (150, 165, 190)
 STEPS = [
-    ("python -m pytest", "502 tests pass, no API key needed"),
+    ("python -m pytest", "503 tests pass, no API key needed"),
     ("python -m evals.baseline", "a copy of the input passes 42% of checks"),
     ("python -m evals.run --live", "the real agents pass 143 of 144 checks (99%)"),
     ("python -m evals.run --live --repeat 3", "19 of 22 cases pass all three runs (86%)"),
@@ -28,7 +28,7 @@ def frame(shown: int) -> Image.Image:
     d.text((40, 34), "111 AI agents on one tested loop", font=title, fill=OUT)
     d.text((40, 72), "github.com/ferdinandozcc/Agents", font=mono, fill=DIM)
     y = 130
-    for i, (cmd, out) in enumerate(STEPS[:shown]):
+    for cmd, out in STEPS[:shown]:
         d.text((40, y), "$ " + cmd, font=mono, fill=CMD)
         d.text((64, y + 32), out, font=mono, fill=OUT)
         y += 90
