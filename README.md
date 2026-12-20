@@ -4,7 +4,7 @@
 
 **[Open the portfolio](https://ferdinandozcc.github.io/portfolio/)** · [Versión en español](https://ferdinandozcc.github.io/portfolio/es/) · [PDF](https://ferdinandozcc.github.io/portfolio/Portfolio_Ferdinando_Zanardi.pdf)
 
-Twelve pieces of work by Ferdinando Zanardi, in four parts of the same job. Bringing AI to teams, testing it against a bar agreed beforehand, running delivery on data, and supporting leadership on business decisions. Every piece has a live demo or a public repository. The companies and the data are fictional.
+Thirteen pieces of work by Ferdinando Zanardi, in four parts of the same job. Bringing AI to teams, testing it against a bar agreed beforehand, running delivery on data, and supporting leadership on business decisions. Every piece has a live demo or a public repository. The companies and the data are fictional.
 
 ## 1. AI adoption
 
@@ -30,13 +30,13 @@ One scoring model for a group in several countries, with EU AI Act risk tiers, r
 
 <a href="https://ferdinandozcc.github.io/contact-deflection-pilot/"><img src="https://github.com/ferdinandozcc/contact-deflection-pilot/raw/main/docs/header.gif" alt="A short tour of contact-deflection-pilot" width="100%"></a>
 
-Evaluated on contacts it had never seen, the agent resolved 50% against 5% for rules with no unsafe answers, and the recommendation was not to scale yet because it missed the bar agreed beforehand. [Live demo](https://ferdinandozcc.github.io/contact-deflection-pilot/) · [Repository](https://github.com/ferdinandozcc/contact-deflection-pilot)
+Evaluated on contacts it had never seen, the agent resolved 50% against 5% for rules with no unsafe answers, and the recommendation was not to scale yet because it missed the bar agreed beforehand. It's ready for four weeks in shadow mode on a real support inbox, where nothing is sent and one unsafe draft stops the run. [Live demo](https://ferdinandozcc.github.io/contact-deflection-pilot/) · [Repository](https://github.com/ferdinandozcc/contact-deflection-pilot)
 
 ### How do you know an agent isn't making things up?
 
 <a href="https://github.com/ferdinandozcc/Agents"><img src="docs/agents.gif" alt="Summary of the Agents repo test and eval runs" width="100%"></a>
 
-111 agents on one tested loop. Evals check that they don't invent figures or leave things out, and a baseline checks that the evals themselves would catch a lazy answer. [Repository](https://github.com/ferdinandozcc/Agents)
+111 agents on one tested loop. Evals check that they don't invent figures or leave things out, and a baseline checks that the evals themselves would catch a lazy answer. [Live demo](https://ferdinandozcc.github.io/Agents/) · [Repository](https://github.com/ferdinandozcc/Agents)
 
 ## 3. Programme and delivery
 
@@ -44,7 +44,7 @@ Evaluated on contacts it had never seen, the agent resolved 50% against 5% for r
 
 <a href="https://ferdinandozcc.github.io/pmo-data-foundation/"><img src="https://github.com/ferdinandozcc/pmo-data-foundation/raw/main/docs/header.gif" alt="A short tour of pmo-data-foundation" width="100%"></a>
 
-A project office on live Jira and GitHub data, with Monte Carlo forecasts, DORA metrics and a weekly leadership report that isn't published if it quotes a figure the data doesn't contain. [Live demo](https://ferdinandozcc.github.io/pmo-data-foundation/) · [Repository](https://github.com/ferdinandozcc/pmo-data-foundation)
+A project office on live Jira and GitHub data, with Monte Carlo forecasts, DORA metrics and a weekly leadership report that isn't published if it quotes a figure the data doesn't contain. It's ready to run for a real team, with a client file, a log of every run and an alarm if the morning run is missing. [Live demo](https://ferdinandozcc.github.io/pmo-data-foundation/) · [Repository](https://github.com/ferdinandozcc/pmo-data-foundation)
 
 ### What needs deciding this week, and who needs to be told?
 
@@ -63,6 +63,12 @@ Go or no-go by market from criteria agreed before UAT, and a message to each mar
 <a href="https://ferdinandozcc.github.io/agile-delivery-cockpit/"><img src="https://github.com/ferdinandozcc/agile-delivery-cockpit/raw/main/docs/header.gif" alt="A short tour of agile-delivery-cockpit" width="100%"></a>
 
 Sprint health, impediments, dependencies and releases for five teams, read from the same data without pointing at anyone. [Live demo](https://ferdinandozcc.github.io/agile-delivery-cockpit/) · [Repository](https://github.com/ferdinandozcc/agile-delivery-cockpit)
+
+### Will the programme deliver what was sold, at the margin it was sold at?
+
+<a href="https://ferdinandozcc.github.io/sow-to-delivery/"><img src="https://github.com/ferdinandozcc/sow-to-delivery/raw/main/docs/header.gif" alt="A short tour of sow-to-delivery" width="100%"></a>
+
+A fixed-fee implementation followed for 16 weeks, from the signed contract to go-live. Changes routed to the person who can decide them, and effort and margin forecast every week against what was sold. [Live demo](https://ferdinandozcc.github.io/sow-to-delivery/) · [Repository](https://github.com/ferdinandozcc/sow-to-delivery)
 
 ## 4. Leadership and business
 
