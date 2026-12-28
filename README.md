@@ -4,7 +4,7 @@
 
 **[Open the portfolio](https://ferdinandozcc.github.io/portfolio/)** · [Versión en español](https://ferdinandozcc.github.io/portfolio/es/) · [PDF](https://ferdinandozcc.github.io/portfolio/Portfolio_Ferdinando_Zanardi.pdf)
 
-Thirteen pieces of work by Ferdinando Zanardi, in four parts of the same job. Bringing AI to teams, testing it against a bar agreed beforehand, running delivery on data, and supporting leadership on business decisions. Every piece has a live demo or a public repository. The companies and the data are fictional.
+Fourteen pieces of work by Ferdinando Zanardi, in four parts of the same job. Bringing AI to teams, testing it against a bar agreed beforehand, running delivery on data, and supporting leadership on business decisions. Every piece has a live demo or a public repository. The companies and the data are fictional.
 
 ## 1. AI adoption
 
@@ -37,6 +37,12 @@ Evaluated on contacts it had never seen, the agent resolved 50% against 5% for r
 <a href="https://github.com/ferdinandozcc/Agents"><img src="docs/agents.gif" alt="Summary of the Agents repo test and eval runs" width="100%"></a>
 
 111 agents on one tested loop. Evals check that they don't invent figures or leave things out, and a baseline checks that the evals themselves would catch a lazy answer. [Live demo](https://ferdinandozcc.github.io/Agents/) · [Repository](https://github.com/ferdinandozcc/Agents)
+
+### How often is the safety check itself wrong?
+
+<a href="https://github.com/ferdinandozcc/overruled"><img src="https://github.com/ferdinandozcc/overruled/raw/main/docs/demo.gif" alt="The overruled command running on its cases" width="100%"></a>
+
+A small public test for the checks that stop AI from stating figures its source doesn't contain. It has cases in English and Spanish built from real answers a check got wrong, and it runs my own check next to two open tools. No check caught a real number given to the wrong owner. [Repository](https://github.com/ferdinandozcc/overruled) · [Results](https://github.com/ferdinandozcc/overruled/blob/main/RESULTS.md)
 
 ## 3. Programme and delivery
 
