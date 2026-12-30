@@ -28,7 +28,7 @@ One scoring model for a group in several countries, with EU AI Act risk tiers, r
 
 <a href="https://ferdinandozcc.github.io/permeable/"><img src="https://github.com/ferdinandozcc/permeable/raw/main/docs/tour.gif" alt="A short tour of permeable" width="100%"></a>
 
-Pick a number a company reports and walk back to its data, the work that moves it and the team that does it. Every question nobody has answered is counted and put under the role that can answer it. A model that drafts answers from a team's documents is built and has never been run. Invented companies, and no session with a real team yet. [Live demo](https://ferdinandozcc.github.io/permeable/) · [Repository](https://github.com/ferdinandozcc/permeable)
+Pick a number a company reports and walk back to its data, the work that moves it and the team that does it. Every question nobody has answered is counted and put under the role that can answer it. A model that drafts answers from a team's documents is built, and it stays switched off until three runs meet a bar set beforehand. Invented companies, and no session with a real team yet. [Live demo](https://ferdinandozcc.github.io/permeable/) · [Repository](https://github.com/ferdinandozcc/permeable)
 
 ## 2. Pilots and agents with controls
 
