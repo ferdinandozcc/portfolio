@@ -4,7 +4,7 @@
 
 **[Open the portfolio](https://ferdinandozcc.github.io/portfolio/)** · [Versión en español](https://ferdinandozcc.github.io/portfolio/es/) · [PDF](https://ferdinandozcc.github.io/portfolio/Portfolio_Ferdinando_Zanardi.pdf)
 
-Fourteen pieces of work by Ferdinando Zanardi, in four parts of the same job. Bringing AI to teams, testing it against a bar agreed beforehand, running delivery on data, and supporting leadership on business decisions. Every piece has a live demo or a public repository. The companies and the data are fictional.
+Fifteen pieces of work by Ferdinando Zanardi, in four parts of the same job. Bringing AI to teams, testing it against a bar agreed beforehand, running delivery on data, and supporting leadership on business decisions. Every piece has a live demo or a public repository. The companies and the data are fictional.
 
 ## 1. AI adoption
 
@@ -23,6 +23,12 @@ An assistant holds the first conversation with each team, every team finds its o
 <a href="https://ferdinandozcc.github.io/ai-use-case-portfolio/"><img src="https://github.com/ferdinandozcc/ai-use-case-portfolio/raw/main/docs/header.gif" alt="A short tour of ai-use-case-portfolio" width="100%"></a>
 
 One scoring model for a group in several countries, with EU AI Act risk tiers, reuse across business units and the pack for the leadership forum. [Live demo](https://ferdinandozcc.github.io/ai-use-case-portfolio/) · [Repository](https://github.com/ferdinandozcc/ai-use-case-portfolio)
+
+### Where does that number come from?
+
+<a href="https://ferdinandozcc.github.io/permeable/"><img src="https://github.com/ferdinandozcc/permeable/raw/main/docs/tour.gif" alt="A short tour of permeable" width="100%"></a>
+
+Pick a number a company reports and walk back to its data, the work that moves it and the team that does it. Every question nobody has answered is counted and put under the role that can answer it. A model that drafts answers from a team's documents is built and has never been run. Invented companies, and no session with a real team yet. [Live demo](https://ferdinandozcc.github.io/permeable/) · [Repository](https://github.com/ferdinandozcc/permeable)
 
 ## 2. Pilots and agents with controls
 
