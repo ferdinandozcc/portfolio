@@ -38,6 +38,7 @@ a:hover{text-decoration:underline}
 .links{display:flex;gap:14px;flex-wrap:wrap;font-size:15px}
 nav.toc{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 6px}
 nav.toc a{font-size:14px;background:#fff;border:1px solid #dfe3ea;border-radius:999px;padding:4px 12px}
+.fit{width:100%;border-collapse:collapse;font-size:14.5px;background:#fff;border:1px solid #dfe3ea;margin:0 0 16px}.fit th,.fit td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid #e6e9ef}.fit th{color:#182543;background:#f0f4fb}
 </style></head><body><div class="wrap">
 <div class="top">
  <div><h1>Ferdinando Zanardi</h1><div class="sub">AI, transformation and programme delivery · Portfolio</div></div>
@@ -46,7 +47,7 @@ nav.toc a{font-size:14px;background:#fff;border:1px solid #dfe3ea;border-radius:
 
 <p class="intro">Fifteen pieces, grouped into four parts of the same job. Bringing AI to teams, testing it against a bar agreed beforehand, running delivery on data, and supporting leadership on business decisions. Every piece has a live demo or a public repository you can open. The companies and the data are fictional.</p>
 
-<nav class="toc"><a href="#adoption">AI adoption</a><a href="#pilots">Pilots and agents</a><a href="#delivery">Programme and delivery</a><a href="#leadership">Leadership and business</a></nav>
+<nav class="toc"><a href="#adoption">AI adoption</a><a href="#pilots">Pilots and agents</a><a href="#delivery">Programme and delivery</a><a href="#leadership">Leadership and business</a><a href="#fit">How they fit</a></nav>
 
 <div class="group" id="adoption"><span>1.</span> AI adoption</div>
 
@@ -213,6 +214,19 @@ nav.toc a{font-size:14px;background:#fff;border:1px solid #dfe3ea;border-radius:
   <div class="links"><a href="https://ferdinandozcc.github.io/carf-implementation-desk/">Demo</a><a href="https://github.com/ferdinandozcc/carf-implementation-desk">Repository</a></div>
  </div>
 </div>
+
+<div class="group" id="fit">How five of them fit</div>
+
+<p class="intro">Five of the repositories share a method and a vocabulary. Each runs from its own checkout. What one takes from another is a copy fixed to one commit, or a job of its own that checks out that commit.</p>
+
+<table class="fit">
+ <tr><th>Repository</th><th>What it holds</th><th>What it does not cover</th><th>What it takes from another</th></tr>
+ <tr><td><a href="https://github.com/ferdinandozcc/circuito-adopcion-ia">circuito-adopcion-ia</a></td><td>A method for AI adoption by team, shown on an invented group of agencies</td><td>It runs no model</td><td>Nothing</td></tr>
+ <tr><td><a href="https://github.com/ferdinandozcc/permeable">permeable</a></td><td>A map of an invented company, with who owns each number, who decides and what each team has confirmed</td><td>It names no person, and only a team can confirm a note</td><td>Nothing</td></tr>
+ <tr><td><a href="https://github.com/ferdinandozcc/pmo-data-foundation">pmo-data-foundation</a></td><td>A weekly run on a fictional portfolio. Code computes the facts, a model drafts the pack, code checks its figures and a person approves</td><td>Its check reads figures and dates, not words</td><td>A copy of one map from permeable, fixed to a commit. A test checks the copy matches that commit</td></tr>
+ <tr><td><a href="https://github.com/ferdinandozcc/overruled">overruled</a></td><td>Fixed cases for testing the scripts that check an AI answer, with what each script gets right and wrong</td><td>It reports counts on a small set, not rates</td><td>A copy of the script in Agents that reads numbers in a text, fixed to a commit. The check of pmo-data-foundation runs in a job of its own, at one commit</td></tr>
+ <tr><td><a href="https://github.com/ferdinandozcc/Agents">Agents</a></td><td>Small example agents that use the same loop, with automated evaluations, approvals by a person and recorded runs</td><td>Its runs with a model are started by a person</td><td>Nothing. Its script that reads numbers is tested on the public cases of overruled</td></tr>
+</table>
 
 <div class="foot">Example data and companies are fictional.</div>
 </div></body></html>
