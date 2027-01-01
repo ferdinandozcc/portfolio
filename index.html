@@ -47,7 +47,7 @@ nav.toc a{font-size:14px;background:#fff;border:1px solid #dfe3ea;border-radius:
 
 <p class="intro">Fifteen pieces, grouped into four parts of the same job. Bringing AI to teams, testing it against a bar agreed beforehand, running delivery on data, and supporting leadership on business decisions. Every piece has a live demo or a public repository you can open. The companies and the data are fictional.</p>
 
-<nav class="toc"><a href="#adoption">AI adoption</a><a href="#pilots">Pilots and agents</a><a href="#delivery">Programme and delivery</a><a href="#leadership">Leadership and business</a><a href="#fit">How they fit</a></nav>
+<nav class="toc"><a href="#adoption">AI adoption</a><a href="#pilots">Pilots and agents</a><a href="#delivery">Programme and delivery</a><a href="#leadership">Leadership and business</a><a href="#fit">How they fit</a><a href="#decide">Who decides</a></nav>
 
 <div class="group" id="adoption"><span>1.</span> AI adoption</div>
 
@@ -226,6 +226,24 @@ nav.toc a{font-size:14px;background:#fff;border:1px solid #dfe3ea;border-radius:
  <tr><td><a href="https://github.com/ferdinandozcc/pmo-data-foundation">pmo-data-foundation</a></td><td>A weekly run on a fictional portfolio. Code computes the facts, a model drafts the pack, code checks its figures and a person approves</td><td>Its check reads figures and dates, not words</td><td>A copy of one map from permeable, fixed to a commit. A test checks the copy matches that commit</td></tr>
  <tr><td><a href="https://github.com/ferdinandozcc/overruled">overruled</a></td><td>Fixed cases for testing the scripts that check an AI answer, with what each script gets right and wrong</td><td>It reports counts on a small set, not rates</td><td>A copy of the script in Agents that reads numbers in a text, fixed to a commit. The check of pmo-data-foundation runs in a job of its own, at one commit</td></tr>
  <tr><td><a href="https://github.com/ferdinandozcc/Agents">Agents</a></td><td>Small example agents that use the same loop, with automated evaluations, approvals by a person and recorded runs</td><td>Its runs with a model are started by a person</td><td>Nothing. Its script that reads numbers is tested on the public cases of overruled</td></tr>
+</table>
+
+<div class="group" id="decide">What a person decides, and what a test checks</div>
+
+<p class="intro">Each piece starts from a question someone has to answer, and leaves the answer with that person. None has run for a real team, so none shows that it helped. Where a repository says what would count as helping, it is a bar written before the run.</p>
+
+<table class="fit">
+ <tr><th>Repository</th><th>What a person decides</th><th>What a test checks</th></tr>
+ <tr><td><a href="https://github.com/ferdinandozcc/circuito-adopcion-ia">circuito-adopcion-ia</a></td><td>Whether a pilot scales, and the bar it has to meet, set before it starts</td><td>Each pilot is decided by that bar, no figure is about one person, and the committee page quotes only computed figures</td></tr>
+ <tr><td><a href="https://github.com/ferdinandozcc/permeable">permeable</a></td><td>A team confirms what the map says about it</td><td>A missing answer stays a question, and a coding agent cannot write a confirmation</td></tr>
+ <tr><td><a href="https://github.com/ferdinandozcc/pmo-data-foundation">pmo-data-foundation</a></td><td>Whether the weekly pack goes out, by merging it</td><td>A pack that states a number or date no fact holds is refused, and the page is what the code renders</td></tr>
+ <tr><td><a href="https://github.com/ferdinandozcc/overruled">overruled</a></td><td>The label of each case, and which checker may be run</td><td>The tables are what the code computes, and a checker that crashes is never counted as a verdict</td></tr>
+ <tr><td><a href="https://github.com/ferdinandozcc/Agents">Agents</a></td><td>Any action that reaches people, and any run that costs money</td><td>A call that reaches people is recorded and not run, a path outside the workspace is refused, and the stop switch ends a run</td></tr>
+ <tr><td><a href="https://github.com/ferdinandozcc/contact-deflection-pilot">contact-deflection-pilot</a></td><td>Legal threats, fraud, vulnerable customers and repeat contacts, which always go to a person</td><td>A legal threat always goes to a person, personal data is removed before the model reads, and one unsafe draft stops the run with nothing sent</td></tr>
+ <tr><td><a href="https://github.com/ferdinandozcc/sow-to-delivery">sow-to-delivery</a></td><td>A change, by the role the contract allows to decide it</td><td>The fee comes from the contract's rate and is never typed, a decision stops counting when its subject is edited, and the client pack carries no cost or margin</td></tr>
+ <tr><td><a href="https://github.com/ferdinandozcc/bid-desk">bid-desk</a></td><td>Each stage of a bid, by signing it off</td><td>The build fails if a requirement lacks its literal quote and page</td></tr>
+ <tr><td><a href="https://github.com/ferdinandozcc/carf-implementation-desk">carf-implementation-desk</a></td><td>A data mapping, and each note to a client, by a named person</td><td>A note with a number the facts do not hold cannot be approved, and nationality is refused as tax residence</td></tr>
+ <tr><td><a href="https://github.com/ferdinandozcc/itv">itv</a></td><td>Any new topic</td><td>The job's prompt keeps its rule that text from email and transcripts is data, and a fetch of a barred site is refused</td></tr>
 </table>
 
 <div class="foot">Example data and companies are fictional.</div>
